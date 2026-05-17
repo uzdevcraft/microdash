@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&family=Momo+Trust+Display&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light dark;
+
+  /* Primary brand color */
+  --primary: 160 94% 40%;
+  --primary-foreground: 0 0% 100%;
+
+  /* Dashboard colors */
+  --background: 220 14% 96%;
+  --foreground: 220 9% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 220 9% 12%;
+  --muted: 220 14% 90%;
+  --muted-foreground: 220 9% 46%;
+  --border: 220 13% 91%;
+  --accent: 160 94% 40%;
+  --accent-foreground: 0 0% 100%;
+
+  /* Sidebar */
+  --sidebar-bg: 220 15% 12%;
+  --sidebar-foreground: 220 14% 85%;
+  --sidebar-hover: 220 15% 18%;
+  --sidebar-active: 160 94% 40%;
+
+  /* Charts */
+  --chart-1: 160 94% 40%;
+  --chart-2: 200 95% 55%;
+  --chart-3: 280 65% 60%;
+  --chart-4: 35 95% 55%;
+  --chart-5: 350 80% 60%;
+}
+
+[data-mantine-color-scheme='dark'] {
+  --background: 220 15% 8%;
+  --foreground: 220 14% 92%;
+  --card: 220 15% 12%;
+  --card-foreground: 220 14% 92%;
+  --muted: 220 15% 18%;
+  --muted-foreground: 220 14% 60%;
+  --border: 220 15% 20%;
+
+  --sidebar-bg: 220 18% 6%;
+  --sidebar-foreground: 220 14% 75%;
+  --sidebar-hover: 220 15% 14%;
+}
+
+html[data-mantine-color-scheme='dark'] {
+  --mantine-color-text: #fff !important;
+}
+
+html[data-mantine-color-scheme='light'] {
+  --mantine-color-text: #000 !important;
+}
+
+/* Mantine theme overrides */
+.mantine-Paper-root {
+  background-color: hsl(var(--card));
+  border-color: hsl(var(--border));
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
+body {
+  scrollbar-width: thin;
+  color: hsl(var(--foreground));
+  font-family: 'Heebo', sans-serif;
+  background-color: hsl(var(--background));
+}

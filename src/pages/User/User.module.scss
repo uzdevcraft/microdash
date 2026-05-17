@@ -1,0 +1,71 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.header {
+  margin-bottom: 12px;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  gap: 24px;
+}
+
+.card {
+  width: 100%;
+  padding: 24px;
+  border-radius: 8px;
+  background: hsl(var(--muted-foreground) / 0.1);
+}
+
+.profileCard {
+  width: 25%;
+  text-align: center;
+}
+
+.avatarBox {
+  position: relative;
+  display: inline-block;
+}
+
+.cameraBtn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+.userName {
+  font-size: 18px;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.infoRow {
+  justify-content: center;
+}
+
+.tabs {
+  margin-bottom: 24px;
+}
+
+.formGrid {
+  margin-bottom: 24px;
+}
+
+.formStack {
+  max-width: 420px;
+}
+
+.fullWidth {
+  grid-column: span 2;
+}
+
+.primaryBtn {
+  margin-top: 10px;
+  width: fit-content;
+}
